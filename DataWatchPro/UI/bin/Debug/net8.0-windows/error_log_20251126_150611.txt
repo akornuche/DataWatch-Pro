@@ -1,0 +1,17 @@
+Startup Error:
+
+Could not find file 'C:\Git\DataWatch Pro\DataWatchPro\UI\bin\Debug\net8.0-windows\app.ico'.
+
+Stack Trace:
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at System.Drawing.Icon..ctor(String fileName, Int32 width, Int32 height)
+   at DataWatchPro.UI.Views.MainWindow.InitializeSystemTray() in C:\Git\DataWatch Pro\DataWatchPro\UI\Views\MainWindow.xaml.cs:line 28
+   at DataWatchPro.UI.Views.MainWindow..ctor() in C:\Git\DataWatch Pro\DataWatchPro\UI\Views\MainWindow.xaml.cs:line 20
+   at DataWatchPro.UI.App.OnStartup(StartupEventArgs e) in C:\Git\DataWatch Pro\DataWatchPro\UI\App.xaml.cs:line 42
+
+Inner Exception:
+

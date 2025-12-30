@@ -1,0 +1,15 @@
+C:\Git\DataWatch Pro\Data\bin\Debug\net8.0\Data.deps.json
+C:\Git\DataWatch Pro\Data\bin\Debug\net8.0\Data.dll
+C:\Git\DataWatch Pro\Data\bin\Debug\net8.0\Data.pdb
+C:\Git\DataWatch Pro\Data\bin\Debug\net8.0\Domain.dll
+C:\Git\DataWatch Pro\Data\bin\Debug\net8.0\Domain.pdb
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.csproj.AssemblyReference.cache
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.AssemblyInfoInputs.cache
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.AssemblyInfo.cs
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.csproj.CoreCompileInputs.cache
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.csproj.Up2Date
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.dll
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\refint\Data.dll
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\Data.pdb
+C:\Git\DataWatch Pro\Data\obj\Debug\net8.0\ref\Data.dll

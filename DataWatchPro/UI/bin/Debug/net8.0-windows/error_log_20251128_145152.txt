@@ -1,0 +1,16 @@
+Startup Error:
+
+SQLite Error 14: 'unable to open database file'.
+
+Stack Trace:
+   at Microsoft.Data.Sqlite.SqliteException.ThrowExceptionForRC(Int32 rc, sqlite3 db)
+   at Microsoft.Data.Sqlite.SqliteConnectionInternal..ctor(SqliteConnectionStringBuilder connectionOptions, SqliteConnectionPool pool)
+   at Microsoft.Data.Sqlite.SqliteConnectionPool.GetConnection()
+   at Microsoft.Data.Sqlite.SqliteConnectionFactory.GetConnection(SqliteConnection outerConnection)
+   at Microsoft.Data.Sqlite.SqliteConnection.Open()
+   at DataWatchPro.Data.SQLiteContext.InitializeDatabase(String path) in C:\Git\DataWatch Pro\DataWatchPro\Data\SQLiteContext.cs:line 23
+   at DataWatchPro.Data.UsageRepository..ctor(String dbPath) in C:\Git\DataWatch Pro\DataWatchPro\Data\UsageRepository.cs:line 20
+   at DataWatchPro.UI.App.OnStartup(StartupEventArgs e) in C:\Git\DataWatch Pro\DataWatchPro\UI\App.xaml.cs:line 23
+
+Inner Exception:
+

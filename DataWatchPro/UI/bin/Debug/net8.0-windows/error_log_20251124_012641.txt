@@ -1,0 +1,18 @@
+Startup Error:
+
+'Provide value on 'System.Windows.StaticResourceExtension' threw an exception.' Line number '222' and line position '62'.
+
+Stack Trace:
+   at System.Windows.Markup.XamlReader.RewrapException(Exception e, IXamlLineInfo lineInfo, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.Load(XamlReader xamlReader, IXamlObjectWriterFactory writerFactory, Boolean skipJournaledProperties, Object rootObject, XamlObjectWriterSettings settings, Uri baseUri)
+   at System.Windows.Markup.WpfXamlLoader.LoadBaml(XamlReader xamlReader, Boolean skipJournaledProperties, Object rootObject, XamlAccessLevel accessLevel, Uri baseUri)
+   at System.Windows.Markup.XamlReader.LoadBaml(Stream stream, ParserContext parserContext, Object parent, Boolean closeStream)
+   at System.Windows.Application.LoadComponent(Object component, Uri resourceLocator)
+   at DataWatchPro.UI.Views.MainWindow.InitializeComponent() in C:\Git\DataWatch Pro\DataWatchPro\UI\Views\MainWindow.xaml:line 1
+   at DataWatchPro.UI.Views.MainWindow..ctor() in C:\Git\DataWatch Pro\DataWatchPro\UI\Views\MainWindow.xaml.cs:line 10
+   at DataWatchPro.UI.App.OnStartup(StartupEventArgs e) in C:\Git\DataWatch Pro\DataWatchPro\UI\App.xaml.cs:line 42
+
+Inner Exception:
+Cannot find resource named 'StringToVisibilityConverter'. Resource names are case sensitive.
+   at System.Windows.StaticResourceExtension.ProvideValueInternal(IServiceProvider serviceProvider, Boolean allowDeferredReference)
+   at MS.Internal.Xaml.Runtime.ClrObjectRuntime.CallProvideValue(MarkupExtension me, IServiceProvider serviceProvider)

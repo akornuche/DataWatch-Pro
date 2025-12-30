@@ -1,0 +1,11 @@
+C:\Git\DataWatch Pro\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Git\DataWatch Pro\Domain\bin\Debug\net8.0\Domain.dll
+C:\Git\DataWatch Pro\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.dll
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Git\DataWatch Pro\Domain\obj\Debug\net8.0\ref\Domain.dll

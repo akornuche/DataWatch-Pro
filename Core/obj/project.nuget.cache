@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "RIHYncfEVRs=",
+  "success": true,
+  "projectFilePath": "C:\\Git\\DataWatch Pro\\Core\\Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PROGRESSIVE\\.nuget\\packages\\serilog\\3.1.1\\serilog.3.1.1.nupkg.sha512",
+    "C:\\Users\\PROGRESSIVE\\.nuget\\packages\\serilog.enrichers.thread\\3.1.0\\serilog.enrichers.thread.3.1.0.nupkg.sha512",
+    "C:\\Users\\PROGRESSIVE\\.nuget\\packages\\serilog.sinks.console\\5.0.1\\serilog.sinks.console.5.0.1.nupkg.sha512",
+    "C:\\Users\\PROGRESSIVE\\.nuget\\packages\\serilog.sinks.file\\5.0.0\\serilog.sinks.file.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
