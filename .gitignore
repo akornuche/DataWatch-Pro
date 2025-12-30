@@ -1,0 +1,27 @@
+# Binaries and build outputs
+bin/
+obj/
+publish/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# User-specific files
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
